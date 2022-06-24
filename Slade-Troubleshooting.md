@@ -1,0 +1,2 @@
+# Running the right damn map
+Every time I launch GZDoom from within Slade I get the DOOM2.WAD IWAD instead of the map I'm currently editing in my custom WAD.  Neither the -file nor the -warp CLI from https://zdoom.org/wiki/Command_line_parameters seemed to help, but the +map argument finally did the trick; if you just add +map kennels to the Extra Parameters field of Slade's map launcher dialog, you can jump right into the kennels map from the custom WAD.
